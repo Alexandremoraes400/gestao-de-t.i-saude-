@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alexandre Moraes | Gestão T.I. Saúde</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body { background-color: #030712; }
+        .glass { background: rgba(17, 24, 39, 0.7); backdrop-filter: blur(12px); }
+    </style>
+</head>
+<body class="text-white font-sans scroll-smooth">
+
+    <nav class="fixed w-full z-50 bg-gray-900/80 backdrop-blur-md border-b border-gray-800">
+        <div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between text-sm">
+            <div class="text-xl font-bold tracking-tighter text-blue-500 underline decoration-2 offset-4">ALEXANDRE.TI</div>
+            <div class="hidden md:flex items-center space-x-6 font-medium">
+                <a href="#vacinacao" class="hover:text-blue-400 transition">Vacinas</a>
+                <a href="#unidades" class="hover:text-blue-400 transition">Unidades</a>
+                <a href="http://esus.embuguacu.sp.gov.br" target="_blank" 
+                   class="bg-blue-600 hover:bg-blue-500 text-white px-4 py-2 rounded-lg font-bold transition flex items-center gap-2 shadow-lg shadow-blue-900/20">
+                    <i class="fa-solid fa-server text-xs"></i> ACESSAR e-SUS
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <header id="inicio" class="pt-32 pb-16 px-6 text-center">
+        <h1 class="text-5xl md:text-7xl font-extrabold mb-6 bg-gradient-to-r from-blue-400 to-emerald-400 bg-clip-text text-transparent">
+            Engenharia da Computação & <br>Gestão de T.I.
+        </h1>
+        <p class="text-gray-400 text-lg max-w-2xl mx-auto mb-4">
+            Soluções escaláveis para o setor público e automação de sistemas com foco em alta performance.
+        </p>
+        <div class="text-xs font-mono text-blue-500 uppercase tracking-widest">
+            Alexandre De Moraes Filho | Embu-Guaçu - SP
+        </div>
+    </header>
+
+    <section id="stack" class="py-12 bg-gray-900/30 px-6">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+            <div class="p-8 bg-gray-800/50 rounded-2xl border border-gray-700 hover:border-blue-500/50 transition duration-300">
+                <i class="fa-brands fa-python text-blue-500 text-3xl mb-4"></i>
+                <h3 class="text-xl font-bold mb-2">Python & APIs</h3>
+                <p class="text-gray-400 text-sm">Desenvolvimento de backends robustos com Flask para monitoramento de dados da saúde.</p>
+            </div>
+            <div class="p-8 bg-gray-800/50 rounded-2xl border border-gray-700 hover:border-emerald-500/50 transition duration-300">
+                <i class="fa-solid fa-microchip text-emerald-500 text-3xl mb-4"></i>
+                <h3 class="text-xl font-bold mb-2 text-white">Hardware T.I.</h3>
+                <p class="text-gray-400 text-sm">Manutenção preventiva e corretiva de ativos de rede e hardware nas UBS.</p>
+            </div>
+            <div class="p-8 bg-gray-800/50 rounded-2xl border border-gray-700 hover:border-purple-500/50 transition duration-300">
+                <i class="fa-solid fa-code text-purple-500 text-3xl mb-4"></i>
+                <h3 class="text-xl font-bold mb-2 text-white">Arquitetura MIPS</h3>
+                <p class="text-gray-400 text-sm">Estudo de organização de computadores e sistemas de baixo nível para Engenharia.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="vacinacao" class="py-16 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex items-center justify-between mb-10">
+                <h2 class="text-3xl font-bold italic text-emerald-400 flex items-center gap-3">
+                    <i class="fa-solid fa-syringe"></i> Estoque de Imunizantes SUS
+                </h2>
+                <span class="text-[10px] bg-emerald-500/20 text-emerald-400 px-3 py-1 rounded-full border border-emerald-500/30 animate-pulse font-mono uppercase tracking-tighter">Dados em Tempo Real</span>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6" id="grid-vacinas">
+                </div>
+        </div>
+    </section>
+
+    <section id="unidades" class="py-16 px-6 bg-gray-900/50">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-3xl font-bold mb-10 text-blue-400 flex items-center gap-3 italic">
+                <i class="fa-solid fa-hospital"></i> Rede de Atendimento Municipal
+            </h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4" id="grid-unidades">
+                </div>
+        </div>
+    </section>
+
+    <footer class="py-12 border-t border-gray-800 text-center text-gray-500 text-sm">
+        <p class="font-bold text-gray-300 mb-1">Alexandre De Moraes Filho</p>
+        <p class="mb-4">Técnico de T.I. da Saúde | Secretaria Municipal de Saúde</p>
+        
+        <div class="flex justify-center items-center gap-6 mt-4">
+            <a href="https://wa.me/5511993226759" target="_blank" class="hover:text-green-400 transition flex items-center gap-2">
+                <i class="fa-brands fa-whatsapp text-lg"></i> WhatsApp
+            </a>
+            <a href="mailto:alexandremoraes1645@gmail.com" class="hover:text-blue-400 transition flex items-center gap-2">
+                <i class="fa-solid fa-envelope text-lg"></i> E-mail Profissional
+            </a>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/5511993226759" target="_blank" 
+       class="fixed bottom-6 right-6 bg-green-500 hover:bg-green-600 text-white w-14 h-14 rounded-full flex items-center justify-center shadow-2xl transition-all hover:scale-110 z-50 group">
+        <i class="fa-brands fa-whatsapp text-3xl"></i>
+        <span class="absolute right-16 bg-gray-900 text-white text-[10px] py-1 px-3 rounded opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap border border-gray-700 uppercase tracking-widest font-bold">
+            Suporte T.I. Alexandre
+        </span>
+    </a>
+
+    <script>
+        const API = 'http://127.0.0.1:5000/api';
+        const coresB = { emerald: 'bg-emerald-500', yellow: 'bg-yellow-500', red: 'bg-red-500' };
+        const coresT = { emerald: 'text-emerald-400', yellow: 'text-yellow-400', red: 'text-red-400' };
+
+        async function carregarSistema() {
+            try {
+                // Carregar Vacinas
+                const resVac = await fetch(`${API}/vacinacao`);
+                const vacinas = await resVac.json();
+                document.getElementById('grid-vacinas').innerHTML = vacinas.map(v => `
+                    <div class="bg-gray-900 p-5 rounded-xl border border-gray-800 hover:bg-gray-800/30 transition">
+                        <div class="flex justify-between items-start mb-2">
+                            <h4 class="font-bold text-sm text-gray-200">${v.vacina}</h4>
+                            <span class="${coresT[v.cor]} text-[10px] font-mono">${v.estoque}</span>
+                        </div>
+                        <div class="w-full bg-gray-800 h-1 rounded-full overflow-hidden">
+                            <div class="${coresB[v.cor]} h-1" style="width: ${v.estoque}"></div>
+                        </div>
+                    </div>
+                `).join('');
+
+                // Carregar Unidades
+                const resUnit = await fetch(`${API}/ubs`);
+                const unidades = await resUnit.json();
+                document.getElementById('grid-unidades').innerHTML = unidades.map(u => `
+                    <div class="bg-gray-800/40 p-4 rounded-xl border border-gray-700 hover:border-blue-500/50 transition">
+                        <div class="flex justify-between items-center mb-2">
+                            <span class="text-[9px] text-blue-500 font-mono uppercase tracking-tighter">${u.tipo}</span>
+                            <div class="w-2 h-2 rounded-full bg-green-500 animate-pulse"></div>
+                        </div>
+                        <h4 class="text-white font-bold text-xs tracking-tight leading-tight">${u.nome}</h4>
+                    </div>
+                `).join('');
+            } catch (err) {
+                console.error("Ligue o servidor Python!");
+            }
+        }
+        window.onload = carregarSistema;
+    </script>
+</body>
+</html>
